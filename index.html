@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amaan | Developer Portfolio</title>
+  <style>
+    :root {
+      --main-color: #00bcd4;
+      --secondary-color: #ff4081;
+      --bg-color: #f0f4f8;
+      --text-dark: #333;
+      --text-light: #fff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(45deg, var(--main-color), var(--secondary-color));
+      color: white;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    section {
+      padding: 2rem 1rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: var(--main-color);
+    }
+
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      padding: 1.5rem;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .card h3 {
+      color: var(--secondary-color);
+      margin-bottom: 10px;
+    }
+
+    .contact {
+      background: linear-gradient(to right, #00bcd4, #2196f3);
+      color: white;
+      border-radius: 10px;
+      padding: 2rem;
+      text-align: center;
+      margin-top: 2rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background-color: #222;
+      color: white;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Amaan</h1>
+  <p>Certified Web Developer | Front-End Expert | Freelancer</p>
+</header>
+
+<section>
+  <h2 class="section-title">About Me</h2>
+  <p>
+    I'm Amaan, a passionate front-end developer with over a year of hands-on experience. Certified by Aptech Computer Center, I specialize in building sleek, user-friendly interfaces. I’ve developed a Flipkart clone, CarDekho clone, and even a video editing website. I also explore MySQL, C++, Python, and game development using Unity & Unreal Engine. Bonus? I know 3D modeling with Blender and SketchUp!
+  </p>
+</section>
+
+<section>
+  <h2 class="section-title">Skills</h2>
+  <div class="skills">
+    <div class="card"><h3>HTML / CSS / JS</h3><p>Strong fundamentals with responsive design and animations.</p></div>
+    <div class="card"><h3>React & Bootstrap</h3><p>Dynamic UIs and mobile-friendly designs.</p></div>
+    <div class="card"><h3>Python / C++</h3><p>Logic building and backend scripting knowledge.</p></div>
+    <div class="card"><h3>MySQL</h3><p>Basic database management and queries.</p></div>
+    <div class="card"><h3>3D Modeling</h3><p>Blender, SketchUp, and Shapr3D expertise.</p></div>
+    <div class="card"><h3>Game Development</h3><p>Unity & Unreal Engine for basic game mechanics and design.</p></div>
+    <div class="card"><h3>Kali Linux</h3><p>Basic cybersecurity tools and ethical hacking knowledge.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Projects</h2>
+  <div class="projects">
+    <div class="card"><h3>Flipkart Clone</h3><p>Fully responsive e-commerce front-end with filtering, categories, and UI components.</p></div>
+    <div class="card"><h3>CarDekho Clone</h3><p>Car listing site with filters, comparison, and clean layout.</p></div>
+    <div class="card"><h3>Video Editing Website</h3><p>In-browser editing tool using HTML5 and JavaScript features.</p></div>
+    <div class="card"><h3>Calculator App</h3><p>Simple calculator with real-time input and UI effects.</p></div>
+    <div class="card"><h3>Tic Tac Toe</h3><p>Classic JavaScript game with responsive layout.</p></div>
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Contact Me</h2>
+  <p>Email: amaan.webdeveloper87@gmail.com</p>
+  <!-- <p>Let's collaborate on something cool!</p> -->
+</section>
+
+<footer>
+  <p> Amaan. Made with ❤ and HTML/CSS.</p>
+</footer>
+
+</body>
+</html>
